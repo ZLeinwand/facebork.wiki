@@ -5,7 +5,7 @@
 ## Users
 
 | Column Name     | Data Type   |  Details                 |
-|-----------------|:-----------:|-------------------------:|
+|-----------------|:-----------:|--------------------------|
 | id              |             | not null, primary key    |
 | Name            |string       | not null                 |
 | email           |string       | not null, unique         |
