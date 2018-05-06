@@ -31,13 +31,15 @@
     * Profile Header
       * Cover Photo
       * Profile Picture
-      * Profile Nav (Friends, Photos, Bio?)
+      * Profile Nav (Friends, Photos, Update Info?)
     * Profile Left (persistent)
-      * Mini Bio
+      * Mini Bio/Info
       * Friends Card (top 9?)
       * Photos Card (top 9?)
     * Profile Middle
       * PostIndexContainer(filtered by wallId, in descending chronological order, endless scroll)
+    * Profile Right (when needed)
+      * Update info form
 
   * Page: Friends
     *Friend cards (filtered by userId's friends or search query by name)
