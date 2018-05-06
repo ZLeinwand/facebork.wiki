@@ -3,7 +3,7 @@
 ## Root
   * App
     * Header
-    * Page (Route Switch- NewsFeed, Profile, FriendList)
+    * Page (Route Switch- NewsFeed(index) '/', Profile(show) '/users/:id/, FriendList '/friends/:userId' or query?)
     * Footer
 
 ### Header
@@ -43,40 +43,14 @@
     *Friend cards (filtered by userId's friends or search query by name)
 
   * Page: Auth
+    * Replace right nav bar with Login inputs
     * Sign Up
     * Sign In
 
+### PostIndexContainer: Route(nested?) '/users/:userId/posts' (all posts userId is friends with)
+  * PostListItem
+    * Comments on Post
 
-
-
-
-
-
-## Main Page
-* TopNavBar
-* * Left
-* * Right
-
-* MainPage
-* Chat
-*FriendsOnline
-
-## ProfileContainer
-*  ProfileHeadContainer
-* * CoverPhoto
-* * ProfilePic
-* * ProfileNavBar
-
-* CreatePostForm
-* Post
-* IntroCard
-* PhotosCard
-* FriendsCard
-
-## Friending
-
-## Comments/Posts
-
-## News Feed
-
-## Account Creation/Login
+### CommentListContainer: Route '/posts/:postId/comments' or just user .include on query
+  * CommentListItem
+  * NewCommentForm
