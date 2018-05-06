@@ -1,4 +1,4 @@
-Functional Component Hierarchy
+# Functional Component Hierarchy
 
 ## Root
   * App
@@ -18,7 +18,7 @@ Functional Component Hierarchy
     * Friend Requests
     * LogOut Button
 
-Pages (to feature endless scroll)
+### Pages (to feature endless scroll)
   * Page: NewsFeed
     * Middle
       * NewPostForm(Wall Id == Self)
@@ -26,6 +26,25 @@ Pages (to feature endless scroll)
 
     * Right
       * Trending News Feed (foreign api to find)
+
+  * Page: Profile
+    * Profile Header
+      * Cover Photo
+      * Profile Picture
+      * Profile Nav (Friends, Photos, Bio?)
+    * Profile Left (persistent)
+      * Mini Bio
+      * Friends Card (top 9?)
+      * Photos Card (top 9?)
+    * Profile Middle
+      * PostIndexContainer(filtered by wallId, in descending chronological order, endless scroll)
+
+  * Page: Friends
+    *Friend cards (filtered by userId's friends or search query by name)
+
+  * Page: Auth
+    * Sign Up
+    * Sign In
 
 
 
