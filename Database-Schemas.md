@@ -12,7 +12,6 @@
 | password_digest | string      | not null                 |
 | session_token   | string      | not null, indexed, unique|
 | avi_url         | string      | indexed                  |
-| bio             | text        |                          |
 | timestamps      | datetime    | not null                 |
 
 
@@ -43,6 +42,21 @@
 | id              | integer     | not null, primary key    |
 | friend_one_id   | integer     | not null                 |
 | friend_two_id   | integer     | not null                 |
+| status          | string      |                          |
 | timestamps      | datetime    | not null                 |
 
+
 indexed on: [friend_one_id, friend_two_id], unique: true
+## Bio Table
+
+| Column Name         | Data Type   |  Details                 |
+|---------------------|:-----------:|--------------------------|
+| id                  | integer     | not null, primary key    |
+| user_id             | integer     | not null, indexed, unique|
+| birthplace          | string      |                          |
+| resides             | string      |                          |
+| job_title           | string      |                          |
+| relationship_status | string      |                          |
+| owners_name         | string      |                          |
+| breed               | string      |                          |
+| fav_toy             | string      |                          |
