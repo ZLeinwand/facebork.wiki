@@ -17,21 +17,22 @@ FaceBork, a Facebook clone, is a website that allows GoodDoggos from all over th
 * Floofs can write posts on their friends walls
 * Floofs have a friends list
 
-### 5) Friending (May 11)
-* Doges can search for and send requests to other Doges for friendship
-* Doges can post on friends walls
-* Doges can see friends posts on news feed
-* Doges can comment on friends posts
 
-### 6) Posts/Comments (May 12-15)
+### 5) Posts/Comments (May 12-15)
 * Doggerinos can create a post with content
 * Doggerinos can comment on others' posts
 * Posts will be displayed on both a profile and the news feed
 * Doggerinos will not able to post on a wall if they are not friends with the walls owner
 
-### 7) News Feed (May 16-17)
+### 6) News Feed (May 16-17)
 * Schoobs will have all the posts theyve created mixed with all of their friends posts ordered chronologically descending, endlessly scrolling
-* Schoobs will see trending news
+* Schoobs will see trending news (bonus using trendingnews API)
+
+### 7) Friending (May 11)
+* Doges can search for and send requests to other Doges for friendship
+* Doges can post on friends walls
+* Doges can see friends posts on news feed
+* Doges can comment on friends posts
 
 Plus One Bonus day (May 18) For primo styling
 
