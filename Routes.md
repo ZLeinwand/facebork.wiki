@@ -8,12 +8,17 @@ GET / StaticPagesController#root
 
 ### users
 * POST /api/users - sign up
-* GET /api/users/:userId - get user info for user's wall
-* PATCH /api/users/:userId - update profile info
+* PATCH /api/users/:userId - update name or avatar
+* GET /api/users - get index of users for name and avi for friends index
 
 ### session
 * POST /api/session - log in
 * DELETE /api/session - log out
+
+### profiles
+* POST /api/profiles
+* PATCH /api/profiles/:postId
+
 
 ### posts
 * GET /api/posts - return all posts (filtered by user/wall id)
